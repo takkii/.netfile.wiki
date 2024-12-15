@@ -25,6 +25,8 @@ solargraph.bat stdio
 
 ※ 実行し上記メッセージで待機します。WindowsでもLSPは動作します。
 
+![solagraph_windows](https://github.com/takkii/.netfile/blob/main/images/LSP.gif)
+
 - [vim-plug](https://github.com/junegunn/vim-plug)、プラグインマネージャーを利用します。
 
 ※ 設定はリンク先を読んでください。
