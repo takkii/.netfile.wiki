@@ -1,11 +1,11 @@
 ### 日本語で書きます。
 
-※ プログラミング言語は各自インストールしてください。おそらく、deno/rubyは必須だと想います。
+※ プログラミング言語は各自インストールしてください。
 
 ```markdown
 # 環境
 ・ Windows 11 Home
-・ Use Scoop (Neovim / Goneovim)
+・ Use Scoop (Neovim / Goneovim / deno / ruby)
 ```
 
 この設定ファイルは、私が普段使っていて全て整っています。
