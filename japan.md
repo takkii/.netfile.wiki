@@ -89,10 +89,10 @@ Rubygems/[debug](https://rubygems.org/gems/debug?locale=ja)に依存していま
 
 ※ 他のデバッガーも、母体となるライブラリをインストールしてお使いください。
 
-_以上_
-
 ![zinbeijett](https://github.com/takkii/.netfile/blob/main/images/rubycoding.gif)
 
-※ Dictionaryで読み込んでいるruby_method.txt、私は単語を入れていますが日本語でも英語でも、
+※ Dictionaryで読み込んでいるruby_method.txt、
 
-単語帳のようにコメントに入れられるカスタマイズもありだと想います。
+個人的にruby辞書を入れていますが日本語でも英語でも、
+
+母国語を単語帳のように補完リストをカスタマイズもありだと想います。
