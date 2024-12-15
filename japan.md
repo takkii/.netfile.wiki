@@ -75,3 +75,5 @@ Rubygems/[debug](https://rubygems.org/gems/debug?locale=ja)に依存していま
 ※ 他のデバッガーも、母体となるライブラリをインストールしてお使いください。
 
 _以上_
+
+![zinbeijett](https://github.com/takkii/.netfile/blob/main/images/rubycoding.gif)
