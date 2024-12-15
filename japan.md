@@ -92,3 +92,7 @@ Rubygems/[debug](https://rubygems.org/gems/debug?locale=ja)に依存していま
 _以上_
 
 ![zinbeijett](https://github.com/takkii/.netfile/blob/main/images/rubycoding.gif)
+
+※ Dictionaryで読み込んでいるruby_method.txt、私は単語を入れていますが日本語でも英語でも、
+
+単語帳のようにコメントに入れられるカスタマイズもありだと想います。
