@@ -21,9 +21,14 @@
 solargraph.bat stdio
 ```
 
-> Solargraph is listening on stdio PID=5668
+※ 実行し上記メッセージで待機します
 
-※ 実行し上記メッセージで待機します。WindowsでもLSPは動作します。
+```markdown
+# PID=xxxx, 実行時動的です。固定ではありません。
+Solargraph is listening on stdio PID=5668
+```
+
+※ Windows11でLSPは動作します。補完リストが流れるまでかなり時間がかかります。
 
 ![solagraph_windows](https://github.com/takkii/.netfile/blob/main/images/LSP.gif)
 
