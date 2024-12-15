@@ -34,7 +34,7 @@ Neovimを起動したら、最初は:PlugInstallをしてください。
 
 ※ userはユーザ名です。
 
-> C:/Users/user/.netfile/goneovim/
+> cd C:/Users/user/.netfile/goneovim/
 
 > ruby settings_move.rb
 
@@ -44,7 +44,7 @@ Neovimを起動したら、最初は:PlugInstallをしてください。
 
 ※ settings.tomlを指定のフォルダから削除します。
 
-> C:/Users/user/.netfile/lua/
+> cd C:/Users/user/.netfile/lua/
 
 > ruby lua_folder_move.rb
 
