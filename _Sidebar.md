@@ -1,1 +1,1 @@
-Goneovim, custom settings.
+_The crescent moon reflected on the water's surface was a fantastic sight._
