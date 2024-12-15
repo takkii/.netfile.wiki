@@ -34,27 +34,33 @@ Neovimを起動したら、最初は:PlugInstallをしてください。
 
 ※ userはユーザ名です。
 
-> C:/Users/user/.netfile/goneovim/settings_move.rb
+> C:/Users/user/.netfile/goneovim/
+
+> ruby settings_move.rb
 
 ※ settings.tomlを指定のフォルダに複製します。
 
-> C:/Users/user/.netfile/goneovim/settings_delete.rb
+> ruby settings_delete.rb
 
 ※ settings.tomlを指定のフォルダから削除します。
 
-> C:/Users/user/.netfile/lua/lua_folder_move.rb
+> C:/Users/user/.netfile/lua/
+
+> ruby lua_folder_move.rb
 
 ※ 設定ファイルを指定のフォルダへ複製します。
 
-> C:/Users/user/.netfile/lua/lua_folder_delete.rb
+> ruby lua_folder_delete.rb
 
 ※ 設定ファイルを指定のフォルダから全削除します。
 
-> C:/Users/user/.netfile/neovim/init_create.rb
+> cd C:/Users/user/.netfile/neovim/
+
+> ruby init_create.rb
 
 ※ init.vimを作成します。(ファイル/フォルダ)
 
-> C:/Users/user/.netfile/neovim/init_delete.rb
+> ruby init_delete.rb
 
 ※ init.vimを削除します。(ファイル/フォルダ)
 
