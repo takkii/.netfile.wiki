@@ -26,7 +26,37 @@ Neovimを起動したら、最初は:PlugInstallをしてください。
 
 全て入ったら、Neovimを終了し再度起動してください。
 
-これで終わりです。
+#### 必要に応じて
+
+> cd .netfile
+
+※ userはユーザ名です。
+
+> C:/Users/user/.netfile/goneovim/settings_move.rb
+
+※ settings.tomlを指定のフォルダに複製します。
+
+> C:/Users/user/.netfile/goneovim/settings_delete.rb
+
+※ settings.tomlを指定のフォルダから削除します。
+
+> C:/Users/user/.netfile/lua/lua_folder_move.rb
+
+※ 設定ファイルを指定のフォルダへ複製します。
+
+> C:/Users/user/.netfile/lua/lua_folder_delete.rb
+
+※ 設定ファイルを指定のフォルダから全削除します。
+
+> C:/Users/user/.netfile/neovim/init_create.rb
+
+※ init.vimを作成します。(ファイル/フォルダ)
+
+> C:/Users/user/.netfile/neovim/init_delete.rb
+
+※ init.vimを削除します。(ファイル/フォルダ)
+
+これで終わりです。これ以外のツールは開発版です。通常使いません。
 
 #### 自作 [neoruby-debugger](https://github.com/takkii/neoruby-debugger) は、
 
