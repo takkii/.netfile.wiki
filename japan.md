@@ -21,9 +21,9 @@
 solargraph.bat stdio
 ```
 
-※ Solargraph is listening on stdio PID=5668
+> Solargraph is listening on stdio PID=5668
 
-実行し上記メッセージで待機します。
+※ 実行し上記メッセージで待機します。WindowsでもLSPは動作します。
 
 - [vim-plug](https://github.com/junegunn/vim-plug)、プラグインマネージャーを利用します。
 
