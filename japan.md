@@ -20,6 +20,8 @@
 
 - C:/Users/user(Windows)、ホームフォルダに.netfileを複製してください。
 
+> cd $HOME
+
 > git clone https://github.com/takkii/.netfile.git
 
 私は、[Goneovim](https://github.com/akiyosi/goneovim)を利用していますが他の([neovim-qt](https://github.com/equalsraf/neovim-qt))などでも動作します。
