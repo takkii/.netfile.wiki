@@ -14,6 +14,17 @@
 
 #### 使い方
 
+> :MasonInstall solargraph
+
+```markdown
+# Terminal
+solargraph.bat stdio
+```
+
+※ Solargraph is listening on stdio PID=5668
+
+実行し上記メッセージで待機します。
+
 - [vim-plug](https://github.com/junegunn/vim-plug)、プラグインマネージャーを利用します。
 
 ※ 設定はリンク先を読んでください。
