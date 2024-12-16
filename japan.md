@@ -14,10 +14,14 @@
 
 #### 使い方
 
+> 明示的 ▶ 暗黙的 ▶ エラー
+
+考え方としては上記を参考にします。
+
 > :MasonInstall solargraph
 
 ```markdown
-# Terminal
+# ターミナル、LSPが起動しないとき明示的に起動します。
 solargraph.bat stdio
 ```
 
