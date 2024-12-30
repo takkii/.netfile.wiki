@@ -36,7 +36,11 @@ Solargraph is listening on stdio PID=5668
 
 ※ 設定はリンク先を読んでください。
 
-- C:/Users/user(Windows)、ホームフォルダに.netfileを複製してください。
+```markdown
+# Windows / ($HOME)ホームフォルダに.netfileを複製します
+
+C:/Users/user
+```
 
 > cd $HOME
 
