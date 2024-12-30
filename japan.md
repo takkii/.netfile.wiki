@@ -42,6 +42,8 @@ Solargraph is listening on stdio PID=5668
 C:/Users/user
 ```
 
+※ userはユーザ名です。
+
 > cd $HOME
 
 > git clone https://github.com/takkii/.netfile.git
@@ -55,8 +57,6 @@ Neovimを起動したら、最初は:PlugInstallをしてください。
 #### 必要に応じて自動化ツールを活用します。Rubyで書きました。
 
 > cd .netfile
-
-※ userはユーザ名です。
 
 > cd C:/Users/user/.netfile/goneovim/
 
