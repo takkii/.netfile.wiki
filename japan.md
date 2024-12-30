@@ -14,8 +14,6 @@
 
 #### 使い方
 
-考え方としては上記を参考にします。
-
 > :MasonInstall solargraph
 
 ```markdown
