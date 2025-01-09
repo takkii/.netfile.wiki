@@ -5,7 +5,7 @@
 ```markdown
 # 環境
 ・ Windows 11、メインです。こちらで使ってください！
-・ WSL2、各ディストロで使えます。プラグイン、dictionaryの設定を消してください。
+・ WSL2、各ディストロで使えます。プラグイン、dictionaryの本体と設定を消してください。
 ・ Use Scoop (Neovim / Goneovim / deno / ruby)
 ```
 
