@@ -4,7 +4,8 @@
 
 ```markdown
 # 環境
-・ Windows 11 Home / WSL2、dictionaryの辞書を読めない状態です。解消するか未定。
+・ Windows 11 Home (メイン、こちらで使ってください)
+・ WSL2、各ディストロで使えますが、設定すると単語辞書を読めない状態です。解消するか未定。
 ・ Use Scoop (Neovim / Goneovim / deno / ruby)
 ```
 
