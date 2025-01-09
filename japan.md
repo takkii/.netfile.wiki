@@ -5,7 +5,7 @@
 ```markdown
 # 環境
 ・ Windows 11、メインです。こちらで使ってください！
-・ WSL2、各ディストロで使えますが、設定すると単語辞書を読めない状態です。解消するか未定。
+・ WSL2、各ディストロで使えます。プラグイン、dictionaryの設定を消してください。
 ・ Use Scoop (Neovim / Goneovim / deno / ruby)
 ```
 
