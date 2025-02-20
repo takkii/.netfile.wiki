@@ -40,6 +40,12 @@ Solargraph is listening on stdio PID=5668
 ```markdown
 # 複製先PATH
 ~/.neovim/plugged/.netfile
+
+# 環境変数、HOMEを追加
+ホームフォルダを明示的に書く例えば、
+C:\Users\user
+
+※ userはユーザ名
 ```
 
 ※ vim-plug構成フォルダ内に含むことにしました。
