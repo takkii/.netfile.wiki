@@ -7,6 +7,9 @@
 ・ Windows 11、メインです。こちらで使ってください！
 ・ WSL2、各ディストロで使えます。プラグイン、dictionaryの本体と設定を消してください。
 ・ Use Scoop (Neovim / Goneovim / deno / ruby)
+
+# ruby / load error fixed.
+gem install neovim
 ```
 
 この設定ファイルは、私が普段使っていて全て整っています。
