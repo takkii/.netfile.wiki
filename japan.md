@@ -38,28 +38,25 @@ Solargraph is listening on stdio PID=5668
 ※ 設定はリンク先を読んでください。
 
 ```markdown
-# Windows / ($HOME)ホームフォルダに.netfileを複製します
-
-C:/Users/user
+# 複製先PATH
+~/.neovim/plugged/.netfile
 ```
 
-※ userはユーザ名です。
+※ vim-plug構成フォルダ内に含むことにしました。
 
-> cd $HOME
+> cd $HOME/.neovim/plugged
 
 > git clone https://github.com/takkii/.netfile.git
 
-私は、[Goneovim](https://github.com/akiyosi/goneovim)を利用していますが他の([neovim-qt](https://github.com/equalsraf/neovim-qt))などでも動作します。
+私は、[Goneovim](https://github.com/akiyosi/goneovim)を利用しています。
 
 Neovimを起動したら、最初は:PlugInstallをしてください。
 
 全て入ったら、Neovimを終了し再度起動してください。
 
-#### 必要に応じて自動化ツールを活用します。Rubyで書きました。
+#### 自動化ツールを活用します。Rubyで書きました。
 
-> cd .netfile
-
-> cd C:/Users/user/.netfile/goneovim/
+> cd ~/.neovim/plugged/.netfile/goneovim
 
 > ruby settings_move.rb
 
@@ -69,7 +66,7 @@ Neovimを起動したら、最初は:PlugInstallをしてください。
 
 ※ settings.tomlを指定のフォルダから削除します。
 
-> cd C:/Users/user/.netfile/lua/
+> cd ~/.neovim/plugged/.netfile/lua/
 
 > ruby lua_folder_move.rb
 
@@ -79,7 +76,7 @@ Neovimを起動したら、最初は:PlugInstallをしてください。
 
 ※ 設定ファイルを指定のフォルダから全削除します。
 
-> cd C:/Users/user/.netfile/neovim/
+> cd ~/.neovim/plugged/.netfile/neovim/
 
 > ruby init_create.rb
 
@@ -89,7 +86,7 @@ Neovimを起動したら、最初は:PlugInstallをしてください。
 
 ※ init.vimを削除します。(ファイル/フォルダ)
 
-これで終わりです。これ以外のツールは開発版です。通常使いません。
+これで終わりです。これ以外のツールは、通常使いません。
 
 #### 自作 [neoruby-debugger](https://github.com/takkii/neoruby-debugger) は、
 
