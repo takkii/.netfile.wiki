@@ -41,7 +41,7 @@ Solargraph is listening on stdio PID=5668
 ※ 設定はリンク先を読んでください。
 
 ```markdown
-# 複製先PATH、~/ はホームフォルダ
+# 複製先、~/はホームフォルダ、.neovim/pluggedは無ければ手動で作成してください。
 ~/.neovim/plugged/.netfile
 
 # 環境変数、HOMEを追加
