@@ -42,7 +42,9 @@ Solargraph is listening on stdio PID=5668
 
 ```markdown
 # 複製先、~/はホームフォルダ、.neovim/pluggedは無ければ手動で作成してください。
-mkdir -p ~/.neovim/plugged/.netfile
+mkdir -p ~/.neovim/plugged/
+cd ~/.neovim/plugged/
+git clone https://github.com/takkii/.netfile.git
 
 # 環境変数、HOMEを追加
 ホームフォルダを明示的に書く例えば、
@@ -50,12 +52,6 @@ C:\Users\user
 
 ※ userはユーザ名
 ```
-
-※ vim-plug構成フォルダ内に含むことにしました。
-
-> cd $HOME/.neovim/plugged
-
-> git clone https://github.com/takkii/.netfile.git
 
 私は、[Goneovim](https://github.com/akiyosi/goneovim)を利用しています。
 
