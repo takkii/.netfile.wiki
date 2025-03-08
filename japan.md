@@ -51,11 +51,10 @@ mkdir -p ~/.neovim/plugged/
 cd ~/.neovim/plugged/
 git clone https://github.com/takkii/.netfile.git
 
-# 環境変数、HOMEを追加
-ホームフォルダを明示的に書く例えば、
+# 環境変数、HOMEを追加しホームフォルダを明示的に書きます。
 C:\Users\user
 
-※ userはユーザ名
+※ userはユーザ名です。OS登録時に設定したユーザ名に置き換えてください。
 ```
 
 私は、[Goneovim](https://github.com/akiyosi/goneovim)を利用しています。
