@@ -4,9 +4,9 @@
 
 ```markdown
 # 環境
-・ Windows 11、メインです。こちらで使ってください！
-・ WSL2、各ディストロで使えます。プラグイン、dictionaryの本体と設定を消してください。
-・ Use Scoop (Neovim / Goneovim / deno / ruby)
+・ Windows11、それ用で構成されています。(メイン)
+・ WSL2、使用可。(注意、エラーが解決できないときdictionaryの本体と設定を消してください。)
+・ Use Scoop (Neovim / Goneovim / deno / ruby など)
 
 # フォント
 白源を利用しています。
