@@ -110,10 +110,16 @@ Rubygems/[debug](https://rubygems.org/gems/debug?locale=ja)に依存していま
 
 ![zinbeijett](https://github.com/takkii/.netfile/blob/main/images/rubycoding.gif)
 
-※ Dictionaryで読み込んでいるruby_method.txt、
+※ Dictionaryで指定しているruby_method.txtは、
 
-個人的にruby辞書を入れていますが日本語でも英語でも、
+[ruby-dictionary3](https://github.com/takkii/ruby-dictionary3)に入っています。
 
-母国語を単語帳のように補完リストをカスタマイズもありだと想います。
+個人的にruby単語辞書を入れていますが日本語でも英語でも、
 
-試行を繰り返し、自分専用のエディタに変えていきます。この設定ファイルは私用です。参考程度に閲覧してください。
+母国語を単語帳のように補完リストに表示するカスタマイズもありだと想います。
+
+.gitフォルダを消して自分のプロジェクトに派生することで、
+
+試行を繰り返し、自分専用のエディタに変えていきます。
+
+この設定ファイルは私個人用です。参考程度に閲覧してください。
