@@ -98,7 +98,9 @@ Neovimを起動したら、最初は:PlugInstallをしてください。
 
 これで終わりです。これ以外のツールは、通常使いません。
 
-#### 自作 [neoruby-debugger](https://github.com/takkii/neoruby-debugger) は、
+![neoruby-debugger](https://github.com/takkii/.netfile/blob/main/images/neoruby-debugger.gif)
+
+#### 自主制作 [neoruby-debugger](https://github.com/takkii/neoruby-debugger) は、
 
 Rubygems/[debug](https://rubygems.org/gems/debug?locale=ja)に依存していますが、
 
