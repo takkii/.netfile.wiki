@@ -7,15 +7,15 @@
 ・ Windows11、それ用で構成されています。(メイン)
 ・ WSL2、使用可。(注意、エラーが解決できないときdictionaryの本体と設定を消してください。)
 ・ Use Scoop (Neovim / Goneovim / deno / ruby など)
-
-# フォント
-白源を利用しています。
-
-# ruby / load error fixed.
-gem install neovim
 ```
 
-URLリンク / [白源(フォント)](https://github.com/yuru7/HackGen/releases)
+#### 指定フォント
+
+> [白源](https://github.com/yuru7/HackGen/releases)を利用しています。
+
+#### 起動時、エラーメッセージを解決するには依存ライブラリをインストールします。
+
+> gem install neovim
 
 この設定ファイルは、私が普段使っていて全て整っています。
 
