@@ -8,9 +8,14 @@
 ・ WSL2、各ディストロで使えます。プラグイン、dictionaryの本体と設定を消してください。
 ・ Use Scoop (Neovim / Goneovim / deno / ruby)
 
+# フォント
+白源を利用しています。
+
 # ruby / load error fixed.
 gem install neovim
 ```
+
+URLリンク / [白源(フォント)](https://github.com/yuru7/HackGen/releases)
 
 この設定ファイルは、私が普段使っていて全て整っています。
 
