@@ -111,9 +111,9 @@ Rubygems/[debug](https://rubygems.org/gems/debug?locale=ja)に依存していま
 
 ※ Dictionaryで指定しているruby_method.txtは、
 
-[ruby-dictionary3](https://github.com/takkii/ruby-dictionary3)に入っています。
+[ruby-dict](https://github.com/takkii/ruby-dict)を指定しています。
 
-個人的にruby単語辞書を入れていますが日本語でも英語でも、
+個人的にruby単語辞書を使っていますが日本語でも英語でも、
 
 母国語を単語帳のように補完リストに表示するカスタマイズもありだと想います。
 
