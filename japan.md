@@ -109,9 +109,7 @@ Rubygems/[debug](https://rubygems.org/gems/debug?locale=ja)に依存していま
 
 ![zinbeijett](https://github.com/takkii/.netfile/blob/main/images/rubycoding.gif)
 
-※ Dictionaryで指定しているruby_method.txtは、
-
-[ruby-dict](https://github.com/takkii/ruby-dict)を指定しています。
+※ Dictionary、[ruby-dict](https://github.com/takkii/ruby-dict)/ruby_method.txtを指定しています。
 
 個人的にruby入力補完辞書を使っていますが日本語でも英語でも、
 
