@@ -111,9 +111,9 @@ Rubygems/[debug](https://rubygems.org/gems/debug?locale=ja)に依存していま
 
 ※ Dictionary、[ruby-dict](https://github.com/takkii/ruby-dict)/ruby_method.txtを指定しています。
 
-個人的にruby入力補完辞書を使っていますが日本語でも英語でも、
+個人的にruby入力補完辞書を使っていますが、Node.js/python/phpでも、
 
-母国語を単語帳のように補完リストに表示するカスタマイズもありだと想います。
+その他に単語帳のように母国語を補完リストに追加するカスタマイズもありだと想います。
 
 .gitフォルダを消して自分のプロジェクトに派生することで、
 
