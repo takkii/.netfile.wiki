@@ -4,7 +4,7 @@
 
 ```markdown
 # 環境
-・ Windows11、それ用で構成されています。(メイン)
+・ Windows11、メインで構成されています。
 ・ WSL2、使用可。(注意、エラーが解決できないときdictionaryの本体と設定を消してください。)
 ・ Use Scoop (Neovim / Goneovim / deno / ruby など)
 ```
