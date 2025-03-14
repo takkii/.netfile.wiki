@@ -109,7 +109,7 @@ Rubygems/[debug](https://rubygems.org/gems/debug?locale=ja)に依存していま
 
 ![zinbeijett](https://github.com/takkii/.netfile/blob/main/images/rubycoding.gif)
 
-※ Dictionary、[ruby-dict](https://github.com/takkii/ruby-dict)/ruby_method.txtを指定しています。
+※ Dictionary、[dict](https://github.com/takkii/dict)/load/ruby/neovim/ruby_method.txtを指定しています。
 
 個人的にruby入力補完辞書を使っていますが、Node.js/Python3/PHPでも、
 
