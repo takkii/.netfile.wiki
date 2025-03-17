@@ -111,7 +111,7 @@ Rubygems/[debug](https://rubygems.org/gems/debug?locale=ja)に依存していま
 
 ※ Dictionary、[dict](https://github.com/takkii/dict)/load/ruby/neovim/ruby_method.txtを指定しています。
 
-個人的にrubyの入力補完辞書を使っていますが、Node.js/Python3/PHPでも、
+入力補完辞書には、Ruby/Node.js/PHPがあります。
 
 その他、単語帳のように母国語を補完リストに追加するカスタマイズもありだと想います。
 
