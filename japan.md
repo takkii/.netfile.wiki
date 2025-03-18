@@ -109,7 +109,7 @@ Rubygems/[debug](https://rubygems.org/gems/debug?locale=ja)に依存していま
 
 ![zinbeijett](https://github.com/takkii/.netfile/blob/main/images/rubycoding.gif)
 
-※ Dictionary、[dict](https://github.com/takkii/dict)/load/ruby/neovim/ruby_method.txtを指定しています。
+※ Dictionary、~/.neovim/plugged/[dict](https://github.com/takkii/dict)/load/ruby/neovim/ruby_method.txtを指定しています。
 
 ```markdown
 # プラグイン設定用
